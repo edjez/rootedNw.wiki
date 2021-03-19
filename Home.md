@@ -1,1 +1,1 @@
-Welcome to the rootedNw wiki for Rooted Northwest (rootednw.org) members & explorers!
+Welcome to the rootedNw wiki for Rooted Northwest ([rootednw.org](rootednw.org)) members & explorers!
